@@ -17,7 +17,7 @@ jobs:
           mkdir project
           unzip -o keyboard.zip -d project
           DIR=$(dirname "$(find project -name 'settings.gradle*' | head -n 1)")
-          chmod -R u+rwX project; cp Keyboard.kt "$DIR/src/main/java/com/glass/kb/Keyboard.kt"
+          chmodchmod -R u+rwX project; cp Keyboard.kt "$DIR/src/main/java/com/glass/kb/Keyboard.kt"
           mkdir -p "$DIR/src/main/res/raw"
           cd "$DIR/src/main/res/raw"
           python3 -c "
